@@ -43,3 +43,21 @@ div#center > ytd-searchbox#search > button#search-icon-legacy > tp-yt-paper-tool
 * Links hebben een herkenbare naam
 * Geen element dat een [tabindex]-waarde heeft die groter is dan 0
 * Kopelementen worden weergegeven in aflopende volgorde
+
+## Handmatige test
+
+* The page has a logical tab order
+* Interactive controls are keyboard focusable
+* User focus is not accidentally trapped in a region
+* Custom controls have asssociated labels
+* Visual order on the page follows DOM order
+* Offscreen content is hidden from assistive technology
+
+**Keyboard**
+
+Het tabben door de website werkt gewoon goed, hij selecteert alle elementen alhoewel moet je door veel dingen tabben om ergens bij te komen.
+
+**Screenreader**
+
+* Images hebben geen alt tekst
+* De volgorde van elementen zijn wel juist
