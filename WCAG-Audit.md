@@ -61,3 +61,13 @@ Het tabben door de website werkt gewoon goed, hij selecteert alle elementen alho
 
 * Images hebben geen alt tekst
 * De volgorde van elementen zijn wel juist
+
+**Interactive Elements**
+
+De buttons worden duidelijk aangegeven waarop je kan klikken, je hebt ook lijsten van videos waar je op kan klikken, wat ook best wel duidelijk is maar minder goed dan de buttons.
+
+**Headings and landmarks**
+
+De website maakt geen gebruik van "main", "article" of "section". Ze gebruiken alleen div's en van hun eigen YouTube framework.
+
+# Kleur Contrast
