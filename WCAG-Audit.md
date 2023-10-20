@@ -23,23 +23,23 @@ div#center > ytd-searchbox#search > button#search-icon-legacy > tp-yt-paper-tool
 <tp-yt-paper-tooltip prefix="" class="style-scope ytd-searchbox" role="tooltip" tabindex="-1">
 
 ## Lighthouse geslaagde controles
-[aria-*]-kenmerken komen overeen met hun rollen
-[aria-hidden="true"] is niet aanwezig in het document <body>
-[role]-elementen bevatten alle vereiste [aria-*]-kenmerken
-Elementen met een ARIA [role] die vereisen dat onderliggende elementen een specifieke [role] bevatten, bevatten alle vereiste onderliggende elementen.
-[role]-waarden zijn geldig
-[aria-*]-kenmerken bevatten geldige waarden
-[aria-*]-kenmerken zijn geldig en niet verkeerd gespeld
-Knoppen hebben een toegankelijke naam
-ARIA-ID's zijn uniek
-Afbeeldingselementen bevatten [alt]-kenmerken
-Formulierelementen hebben bijbehorende labels
-[aria-hidden="true"]-elementen bevatten geen focusbare onderliggende elementen
-Elements with the role=text attribute do not have focusable descendents.
-De contrastverhouding van achtergrond- en voorgrondkleuren is voldoende
-Document bevat een <title>-element
-<html>-element bevat een [lang]-kenmerk
-<html>-element bevat een geldige waarde voor het [lang]-kenmerk
-Links hebben een herkenbare naam
-Geen element dat een [tabindex]-waarde heeft die groter is dan 0
-Kopelementen worden weergegeven in aflopende volgorde
+* [aria-*]-kenmerken komen overeen met hun rollen
+* [aria-hidden="true"] is niet aanwezig in het document <body>
+* [role]-elementen bevatten alle vereiste [aria-*]-kenmerken
+* Elementen met een ARIA [role] die vereisen dat onderliggende elementen een specifieke [role] bevatten, bevatten alle vereiste onderliggende elementen.
+* [role]-waarden zijn geldig
+* [aria-*]-kenmerken bevatten geldige waarden
+* [aria-*]-kenmerken zijn geldig en niet verkeerd gespeld
+* Knoppen hebben een toegankelijke naam
+* ARIA-ID's zijn uniek
+* Afbeeldingselementen bevatten [alt]-kenmerken
+* Formulierelementen hebben bijbehorende labels
+* [aria-hidden="true"]-elementen bevatten geen focusbare onderliggende elementen
+* Elements with the role=text attribute do not have focusable descendents.
+* De contrastverhouding van achtergrond- en voorgrondkleuren is voldoende
+* Document bevat een <title>-element
+* <html>-element bevat een [lang]-kenmerk
+* <html>-element bevat een geldige waarde voor het [lang]-kenmerk
+* Links hebben een herkenbare naam
+* Geen element dat een [tabindex]-waarde heeft die groter is dan 0
+* Kopelementen worden weergegeven in aflopende volgorde
