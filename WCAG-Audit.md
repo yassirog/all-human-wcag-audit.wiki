@@ -71,3 +71,4 @@ De buttons worden duidelijk aangegeven waarop je kan klikken, je hebt ook lijste
 De website maakt geen gebruik van "main", "article" of "section". Ze gebruiken alleen div's en van hun eigen YouTube framework.
 
 ## Kleur Contrast
+
