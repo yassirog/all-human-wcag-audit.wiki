@@ -95,3 +95,6 @@ De icons van Youtube zijn zwart met een witte achtergrond waardoor ze ook een sc
 ![image](https://github.com/yassirog/all-human-wcag-audit/assets/144006281/05f5a301-8156-4b92-a0fe-b87263cb4a0b)
 
 (Voorbeeld van youtube iconen)
+
+### Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.)
+Youtube heeft alleen één zoekbar en die outline is grijs waardoor het niet al te goede contrast heeft en scoort hiervoor een 3.8
