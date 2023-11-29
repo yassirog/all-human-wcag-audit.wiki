@@ -92,3 +92,6 @@ De zwarte tekst heeft weer resultaat 16.3 wat zorgt voor weer een duidelijke con
 
 De icons van Youtube zijn zwart met een witte achtergrond waardoor ze ook een score hebben van 16.3
 
+![image](https://github.com/yassirog/all-human-wcag-audit/assets/144006281/05f5a301-8156-4b92-a0fe-b87263cb4a0b)
+
+(Voorbeeld van youtube iconen)
