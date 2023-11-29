@@ -98,3 +98,6 @@ De icons van Youtube zijn zwart met een witte achtergrond waardoor ze ook een sc
 
 ### Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.)
 Youtube heeft alleen één zoekbar en die outline is grijs waardoor het niet al te goede contrast heeft en scoort hiervoor een 3.8
+
+### Check text that overlaps images or video.
+Youtube heeft geen tekst die foto's of video's overlappen. Tekst staat naast of onder een video of foto, nooit er doorheen of erop.
