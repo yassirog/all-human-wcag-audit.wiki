@@ -78,7 +78,7 @@ De kleur contrast (light theme) bij Youtube heeft als resultaat 16.3 voor de hea
 
 ### Check the contrast for all normal-sized text.
 
-De zwarte tekst heeft weer resultaat 16.3 wat zorgt voor weer een duidelijke contrast. Ze hebben ook grijze text als normal-sized text die bijvoorbeeld een kanaalnaam weergeeft en die scoort natuurlijk lager.
+De zwarte tekst heeft weer resultaat 16.3 wat zorgt voor weer een duidelijke contrast. Ze hebben ook grijze text als normal-sized text die bijvoorbeeld een kanaalnaam, weergaven en de uploadtijd weergeeft en die scoort natuurlijk lager.
 
 ![image](https://github.com/yassirog/all-human-wcag-audit/assets/144006281/91b41628-e4f5-4e94-8e09-91d67d1d379c)
 
