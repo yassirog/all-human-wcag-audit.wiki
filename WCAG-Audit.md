@@ -72,7 +72,6 @@ De website maakt geen gebruik van "main", "article" of "section". Ze gebruiken a
 
 ## Kleur Contrast
 
-### Check the contrast for all large-sized text.
-
+**Check the contrast for all large-sized text.**
 (Dit is bij light theme)
 De kleur contrast bij Youtube heeft als resultaat 18.9 voor de headers omdat ze een witte achtergrond gebruiken met zwarte tekst kleur wat zorgt voor een duidelijk contrast. De zwarte tekst slaagd voor alle levels.
