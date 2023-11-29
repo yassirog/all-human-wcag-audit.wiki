@@ -88,7 +88,7 @@ De zwarte tekst heeft weer resultaat 16.3 wat zorgt voor weer een duidelijke con
 
 (Voorbeeld van zwarte normal-sized text)
 
-** Check the contrast for all icons.**
+**Check the contrast for all icons.**
 
 De icons van Youtube zijn zwart met een witte achtergrond waardoor ze ook een score hebben van 16.3
 
