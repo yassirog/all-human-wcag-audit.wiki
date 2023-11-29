@@ -74,6 +74,15 @@ De website maakt geen gebruik van "main", "article" of "section". Ze gebruiken a
 
 **Check the contrast for all large-sized text.**
 
-(Dit is bij light theme)
+De kleur contrast (light theme) bij Youtube heeft als resultaat 16.3 voor de headers omdat ze een witte achtergrond gebruiken met zwarte tekst kleur wat zorgt voor een duidelijk contrast. De zwarte tekst slaagd voor alle levels.
 
-De kleur contrast bij Youtube heeft als resultaat 16.3 voor de headers omdat ze een witte achtergrond gebruiken met zwarte tekst kleur wat zorgt voor een duidelijk contrast. De zwarte tekst slaagd voor alle levels.
+### Check the contrast for all normal-sized text.
+
+De zwarte tekst heeft weer resultaat 16.3 wat zorgt voor weer een duidelijke contrast. Ze hebben ook grijze text als normal-sized text die bijvoorbeeld een kanaalnaam weergeeft en die scoort natuurlijk lager.
+
+![image](https://github.com/yassirog/all-human-wcag-audit/assets/144006281/91b41628-e4f5-4e94-8e09-91d67d1d379c)
+(Voorbeeld van grijze normal-sized text)
+
+![image](https://github.com/yassirog/all-human-wcag-audit/assets/144006281/206294f3-a707-4f83-a367-3b657772204c)
+(Voorbeeld van zwarte normal-sized text)
+
